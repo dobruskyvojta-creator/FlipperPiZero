@@ -1,0 +1,17 @@
+IMplementace 
+
+1. Šifrovaná komunikace mezi RPIs
+
+
+
+
+
+2.HACK MODES
+2.1 EVIL TWIN
+2.2 BADUSB
+2.3 vypinani kamer
+2.4 wifi deuth(shozeni wifi)
+
+
+
+3. 
